@@ -3,6 +3,26 @@
 A machine learning project that predicts server power consumption from hardware and workload-related information, then investigates energy-aware workload allocation through simulation. Multiple regression models are compared, the selected model is explained using SHAP, and different scheduling strategies are evaluated under CPU and RAM capacity constraints.
 
 ---
+## 📑 Table of Contents
+
+| # | Section |
+|---:|---|
+| 1 | [Objectives](#-objectives) |
+| 2 | [Dataset](#-dataset) |
+| 3 | [Data Preprocessing](#-data-preprocessing) |
+| 4 | [Methodology Overview](#-methodology-overview) |
+| 5 | [Models Compared](#-models-compared) |
+| 6 | [Explainable AI: SHAP](#-explainable-ai-shap) |
+| 7 | [Energy-Aware Workload Allocation](#-energy-aware-workload-allocation) |
+| 8 | [Technologies Used](#-technologies-used) |
+| 9 | [Setup](#-setup) |
+| 10 | [Run](#-run) |
+| 11 | [Key Findings](#-key-findings) |
+| 12 | [Limitations and Future Improvements](#-limitations-and-future-improvements) |
+| 13 | [License](#-license) |
+| 14 | [Contact](#-contact) |
+
+---
 
 ## 🎯 Objectives
 
