@@ -351,12 +351,12 @@ Future work could use individual VM-level workload data, model how server featur
 
 ---
 
-## 📜 License
+## 🔐 License
 
-No license has been added to this repository yet.
+This project is licensed under the [MIT License](./LICENSE).
 
 ---
 
-## 📬 Contact
+## ✉️ Contact
 
-For questions, suggestions, or issues related to this project, please open an issue in this GitHub repository.
+For any questions or concerns, feel free to reach out by email at abdullahasan220618@gmail.com
