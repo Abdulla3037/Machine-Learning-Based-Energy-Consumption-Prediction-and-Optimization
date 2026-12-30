@@ -270,8 +270,6 @@ The estimated energy reductions compared with the corresponding model-predicted 
 
 All four strategies successfully allocated all 659 workloads under the three workload conditions. The notebook reported zero CPU capacity violations, zero RAM capacity violations, and zero duplicate assignments.
 
-> **Important limitation:** Workload allocation and energy reductions are simulation-based estimates. They are not verified real-world energy savings. Some server operating features were held constant during hypothetical reallocation, and the project did not physically measure workload migration overhead, server sleep/shutdown power, application response time, or throughput.
-
 ---
 
 ## 🛠️ Technologies Used
@@ -343,11 +341,11 @@ pip install pandas numpy matplotlib seaborn scikit-learn xgboost shap
 
 ## ⚠️ Limitations and Future Improvements
 
-The workload experiments use simulated VM-equivalent workloads based on estimated average CPU and RAM requirements. The dataset does not provide individual VM workload measurements. During simulated reallocation, some features such as CPU load and temperature were kept at their observed values rather than being recalculated from a validated server-behaviour model.
+The workload experiments use simulated VM equivalent workloads based on estimated average CPU and RAM requirements. The dataset does not provide individual VM workload measurements. During simulated reallocation, some features such as CPU load and temperature were kept at their observed values rather than being recalculated from a validated server behavior model.
 
-Energy consumption was estimated from predicted power over a 10-minute interval. Actual server power states, migration overhead, response time, throughput, and Service Level Agreement (SLA) performance were not physically measured. Therefore, the reported energy reductions should be interpreted as model-based simulation estimates, not guaranteed real-world savings.
+Energy consumption was estimated from predicted power over a 10-minute interval. Actual server power states, migration overhead, response time, throughput, and Service Level Agreement (SLA) performance were not physically measured. Therefore, the reported energy reductions should be interpreted as model-based simulation estimates, not guaranteed real world savings.
 
-Future work could use individual VM-level workload data, model how server features change after allocation, include migration and performance constraints, and validate energy estimates using physical server measurements.
+Future work will focus on testing additional machine learning models, improving workload allocation strategies, comparing energy savings under different workloads, and evaluating the results with more test scenarios.
 
 ---
 
