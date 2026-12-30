@@ -341,11 +341,11 @@ pip install pandas numpy matplotlib seaborn scikit-learn xgboost shap
 
 ---
 
-## ⚠️ Research Limitations and Future Improvements
+## ⚠️ Limitations and Future Improvements
 
-The workload experiments use simulated VM-equivalent workloads based on estimated average CPU and RAM requirements. The dataset does not provide individual VM workload measurements. During simulated reallocation, some features—such as CPU load and temperature—were kept at their observed values rather than being recalculated from a validated server-behaviour model.
+The workload experiments use simulated VM-equivalent workloads based on estimated average CPU and RAM requirements. The dataset does not provide individual VM workload measurements. During simulated reallocation, some features such as CPU load and temperature were kept at their observed values rather than being recalculated from a validated server-behaviour model.
 
-Energy consumption was estimated from predicted power over a 10-minute interval. Actual server power states, migration overhead, response time, throughput, and Service Level Agreement (SLA) performance were not physically measured. Therefore, the reported energy reductions should be interpreted as **model-based simulation estimates**, not guaranteed real-world savings.
+Energy consumption was estimated from predicted power over a 10-minute interval. Actual server power states, migration overhead, response time, throughput, and Service Level Agreement (SLA) performance were not physically measured. Therefore, the reported energy reductions should be interpreted as model-based simulation estimates, not guaranteed real-world savings.
 
 Future work could use individual VM-level workload data, model how server features change after allocation, include migration and performance constraints, and validate energy estimates using physical server measurements.
 
