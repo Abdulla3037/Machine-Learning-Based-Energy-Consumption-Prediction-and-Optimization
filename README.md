@@ -23,7 +23,7 @@ A machine learning project that predicts server power consumption from hardware 
 
 ---
 
-## 🎯 Objectives
+## 📌 Objectives
 
 The main objectives of this project are to:
 
