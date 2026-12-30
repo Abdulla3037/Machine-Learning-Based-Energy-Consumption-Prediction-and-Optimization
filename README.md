@@ -16,7 +16,7 @@ A machine learning project that predicts server power consumption from hardware 
 | 7 | [Energy-Aware Workload Allocation](#-energy-aware-workload-allocation) |
 | 8 | [Technologies Used](#-technologies-used) |
 | 9 | [Setup](#-setup) |
-| 10 | [Run](#-run) |
+| 10 | [How to Run](#-how-to-run) |
 | 11 | [Key Findings](#-key-findings) |
 | 12 | [Limitations and Future Improvements](#-limitations-and-future-improvements) |
 | 13 | [License](#-license) |
@@ -336,7 +336,7 @@ pip install pandas numpy matplotlib seaborn scikit-learn xgboost shap
 
 ---
 
-## ▶️ Run
+## ▶️ How to Run
 
 1. Clone or download this repository.
 2. Open the `.ipynb` file using Jupyter Notebook, JupyterLab, or Kaggle Notebook.
