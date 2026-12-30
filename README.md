@@ -167,7 +167,7 @@ The following table shows the validation results recorded in the notebook.
 
 XGBoost achieved the lowest validation MAE and RMSE and the highest validation R² score. It was therefore selected for final testing.
 
-### Final Testing Performance — XGBoost
+### Final Testing Performance: XGBoost
 
 The selected model was evaluated on the previously untouched testing dataset.
 
@@ -201,7 +201,7 @@ XGBRegressor(
 
 ---
 
-## 🧠 Explainable AI — SHAP
+## 🧠 Explainable AI: SHAP
 
 SHAP (SHapley Additive exPlanations) is used to understand how input features influence the XGBoost model's predictions.
 
@@ -230,7 +230,7 @@ Four scheduling strategies are compared:
 
 The scheduling simulation applies maximum CPU and RAM utilization limits of **80%**.
 
-### Scheduling Comparison — High Workload
+### Scheduling Comparison: High Workload
 
 | Scheduling Strategy | Active Servers | Inactive Servers | Predicted Power (W) |
 |---|---:|---:|---:|
@@ -239,7 +239,7 @@ The scheduling simulation applies maximum CPU and RAM utilization limits of **80
 | First Fit Decreasing | 25 | 31 | 31,173.938 |
 | **XGBoost Energy-Aware** | **53** | **3** | **30,985.104** |
 
-### Estimated Energy Consumption — High Workload
+### Estimated Energy Consumption: High Workload
 
 Energy is estimated using the dataset's 10-minute sampling interval.
 
